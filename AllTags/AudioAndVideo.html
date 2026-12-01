@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audio And Video Tags</title>
+</head>
+<body>
+    <h1>Audio Player</h1>
+    <audio controls loop>
+        <source src="./Songs/cloudsystem-lost-galaxy-tense-hybrid-643334.mp3" type="audio/mpeg">
+    </audio><br>
+    <!-- autoplay -->
+    <audio controls>  
+        <source src="./Songs/Daavudi.mp3" type="audio/mpeg">
+    </audio><br>
+     <audio controls muted>
+        <source src="./Songs/Daavudi.mp3" type="audio/mpeg">
+    </audio><br>
+     <audio controls preload="">
+        <source src="./Songs/Daavudi.mp3" type="audio/mpeg">
+    </audio>
+
+    <h1>Video Player</h1>
+    <video width="500" height="300" controls muted>
+        <source src="./Songs/11925753_1080_1920_30fps.mp4" type="video/mp4">
+    </video>
+      <video width="500" height="300" controls autoplay>
+        <source src="./Songs/11925753_1080_1920_30fps.mp4" type="video/mp4">
+    </video>
+      <video width="500" height="300" controls loop>
+        <source src="./Songs/11925753_1080_1920_30fps.mp4" type="video/mp4">
+    </video>
+      <video width="500" height="300" controls poster="./Assets/kalyan.png">
+        <source src="./Songs/11925753_1080_1920_30fps.mp4" type="video/mp4">
+    </video>
+
+      <video width="500" height="300" controls preload="none">
+        <source src="./Songs/11925753_1080_1920_30fps.mp4" type="video/mp4">
+    </video>
+     <video width="500" height="300" controls preload="metadata">
+        <source src="./Songs/11925753_1080_1920_30fps.mp4" type="video/mp4">
+    </video>
+     <video width="500" height="300" controls preload="auto">
+        <source src="./Songs/11925753_1080_1920_30fps.mp4" type="video/mp4">
+    </video>
+<h1>Track</h1>
+    <video width="500" height="300" controls preload="none">
+        <source src="./Songs/11925753_1080_1920_30fps.mp4" type="video/mp4">
+        <track src="./Songs/subtitles.vvt" kind="subtitles" srclang="en" label="English"></track>
+    </video>
+
+</body>
+</html>

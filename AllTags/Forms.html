@@ -4,16 +4,143 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Form</title>
+    <style>
+        .container{
+            border: 2px solid black;
+            width: 400px;
+            text-align: left;
+            margin-left: 520px;
+            margin: 20px auto;
+            padding: 20px;
+        }
+        label{
+            display: inline-block;
+            width: 180px;
+            
+        }
+        input{
+        margin-bottom: 5px;
+        }
+    </style>
 </head>
 <body>
-    <form action="">
-        FirstName : <input type="text" placeholder="Enter your first name ...."><br><br>
-        LastName  : <input type="text" placeholder="Enter your last name ...."><br><br>
-        Email : <input type="email" placeholder="Enter your Email ...."><br><br>
-        Phone : <input type="number" placeholder="Enter your number ...."><br><br>
-        Password : <input type="password" placeholder="Enter your password ...."><br><br>
-        Confirm password : <input type="password" placeholder="Confirm Password ...."><br><br>
-        <button>Submit</button>
+   <div class="container">
+     <form action="">
+        <label for="FirstName">FirstName : </label>
+        <input type="text" placeholder="Enter your first name ...."><br><br>
+        <label for=""> LastName  : </label>
+        <input type="text" placeholder="Enter your last name ...."><br><br>
+        <label for="">  Email :</label>
+        <input type="email" placeholder="Enter your Email ...."><br><br>
+        <label for=""> Phone :</label>
+        <input type="number" placeholder="Enter your number ...."><br><br>
+         <label for=""> Password :</label>
+        <input type="password" placeholder="Enter your password ...."><br><br>
+       <label for=""> Confirm password : </label>
+        <input type="password" placeholder="Confirm Password ...."><br><br>
+        <label for="">Age : </label>
+        <input type="number" placeholder="Enter your Age...."><br><br>
+        <label for="">Date of Birth : </label>
+        <input type="date" placeholder="DOB...."><br><br>
+        <label for="">Gender : </label>
+        Male<input type="radio" value="Male" name="gender ">
+        Female<input type="radio" value="FeMale" name="gender ">
+        Others<input type="radio" value="Others" name="gender "><br><br>
+        <label for="">Hobbies : </label>
+        Music <input type="checkbox" name="Hobbies">
+        Tv <input type="checkbox" name="Hobbies">
+        Art <input type="checkbox" name="Hobbies"><br><br>
+        <label for="">Interests : </label>
+        <input type="checkbox"
+        name="Interests"
+        checked/>Music
+        <input type="checkbox">Dancing<br><br>
+        <label for="">File : </label>
+        <input type="file"><br><br>
+        <label for="">Color : </label>
+        <input type="color"><br><br>
+          <p>Description : </p>
+        <textarea cols="20" rows="3"></textarea><br><br>
+        <label for="">Country : </label>
+        <select name="" id="">
+            <option value="">select </option>
+            <option value="">India</option>
+            <option value="">SouthAfrica</option>
+            <option value="">America</option>
+        </select><br><br>
+
+        <select>
+    <optgroup label="Frontend">
+        <option>HTML</option>
+        <option>CSS</option>
+        <option>JavaScript</option>
+    </optgroup>
+
+    <optgroup label="Backend">
+        <option>Java</option>
+        <option>Python</option>
+    </optgroup>
+</select><br><br>
+
+        <label for="">Form Submission Time :  </label>
+        <input type="time" name="" id="" placeholder="CurrentTIme...."><br><br>
+        <button type="button"> Click Me</button>
+        <button type="submit">Submit</button>
+        <button type="reset">reset</button>
+
+   </div>
     </form>
+
+    <form action="">
+        <button type="button"> Click Me</button>
+        <button type="submit">Submit</button>
+        <button type="reset">reset</button>
+
+        <fieldset>
+            <legend>Personal</legend>
+    <input type="text" placeholder="Enter Name"><br><br>
+    <input type="email" placeholder="Enter Email"><br><br>
+    <input type="text" placeholder="Enter Name"><br><br>
+    <input type="email" placeholder="Enter Email"><br><br>
+</fieldset>
+
+
+    <label>Choose a Course:</label>
+
+<input list="courses">
+
+<datalist id="courses">
+    <option value="Java">
+    <option value="Python">
+    <option value="React">
+    <option value="Angular">
+</datalist>
+
+<label>Downloading:</label>
+
+<progress value="60" max="200"></progress>
+
+
+    </form>
+
+    <form oninput="result.value = Number(a.value) + Number(b.value)">
+
+    <input type="number" id="a" value="10">
+
+    +
+
+    <input type="number" id="b" value="20">
+
+    =
+
+    <output name="result">30</output>
+
+</form>
+<form onclick="result.value=Number(a.value)+Number(b.value)">
+    <input type="number" id="a" value="10">+
+    <input type="number" id="b" value="10">=
+    <output name="result">20</output>
+</form>
+
 </body>
 </html>

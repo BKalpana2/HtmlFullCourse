@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Table</title>
+    <style>
+        table{
+            border: 2px solid black;
+             border-collapse: collapse
+        }
+    </style>
+</head>
+<body>
+    <table border="1">
+        <caption>Student Management Table</caption>
+      <thead>
+            <tr bgcolor="lightblue">
+                <th rowspan="2">S.NO</th>
+                <th rowspan="2">Student Info</th>
+                <th colspan="2">Academic details</th>
+                <th rowspan="2">Remarks</th>
+            </tr>
+            <tr bgcolor="lightblue">
+                <th>Course</th>
+                <th>Marks</th>              
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td rowspan="2" bgcolor="Lavender">1</td>
+                <td rowspan="2">Kalpana <br> Age:21 <br> Gender :Female</td>
+                <td>B.Tech (CSE)</td>
+                <td>90</td>
+                <td>Excellent</td>
+            </tr>
+            <tr>
+                <td>WebDevelopment</td>
+                <td>95</td>
+                 <td>Topper</td>
+            </tr>
+            <tr>
+                <td rowspan="2" bgcolor="Lavender">2</td>
+                <td rowspan="2">Ram <br>Age :22 <br> Gender : Male</td>
+                <td>B.Tech(ECE)</td>
+                <td>85</td>
+                <td>Good</td>
+            </tr>
+            <tr>
+                <td>Data Structures</td>
+                <td>88</td>
+                <td>Good</td>
+            </tr>
+            <tr>
+                <td bgcolor="Lavender">3</td>
+                <td>Sneha<br>Age:20 <br>Gender : FeMale </td>
+                <td>B.Sc(MPC)</td>
+                <td>92</td>
+                <td>Excellent</td>
+            </tr>
+        </tbody>
+        <tfoot>
+         <tr  bgcolor="lightgreen">
+            <th colspan="4">Total Students</th>
+            <th>3</th>
+         </tr>
+            <tr  bgcolor="lightyellow">
+            <td><b>Note : </b></td>
+            <td colspan="3">Marks are Out of 100</td>
+            <td>Keep Learning ....!</td>
+            </tr>
+        </tfoot>
+    </table>
+</body>
+</html>
